@@ -1,0 +1,30 @@
+# Real data and raw comments: never publish (YouTube API terms, privacy)
+data/*
+!data/sample_synthetic.csv
+raw/
+comments_to_label.csv
+comments_labeled.csv
+
+# Secrets
+.env
+*.key
+secrets*
+
+# Model weights and training caches
+*.pt
+*.pth
+*.bin
+*.safetensors
+checkpoints/
+runs/
+wandb/
+
+# Python and Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS and OneDrive clutter
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,6 @@
+mitigation,macro-F1,F1 neutral,macro-F1 Ethiopic,macro-F1 Latin/mixed,script gap
+A. no weighting,0.371,0.037,0.394,0.259,0.135
+B. class weights,0.553,0.318,0.571,0.46,0.111
+C. random oversampling,0.556,0.34,0.568,0.482,0.086
+D. SMOTE,0.558,0.314,0.577,0.478,0.099
+E. script-aware oversampling,0.541,0.277,0.567,0.427,0.14

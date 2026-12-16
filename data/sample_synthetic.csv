@@ -1,0 +1,11 @@
+uid,text,video_topic,video_id,collected_on,label,group
+syn_001,ይህ ቪዲዮ በጣም ጥሩ ነው እና ብዙ ተምሬበታለሁ,technology,abcde12345,12/12/2026,positive,group_a
+syn_002,እዚህ ክፍል ላይ የተባለው ነገር ግልጽ አይደለም,crime,abcde12345,12/12/2026,negative,group_b
+syn_003,ስለ መረጃው እናመሰግናለን እንቀጥልበት,politics,abcde12345,12/12/2026,neutral,group_a
+syn_004,በጣም አስደሳች እና ጠቃሚ ማብራሪያ ነው,technology,abcde12345,12/12/2026,positive,group_b
+syn_005,ይህ አስተያየት ምንም አዲስ ነገር አላመጣም,travel,abcde12345,12/12/2026,neutral,group_b
+syn_006,የድምጹ ጥራት ደካማ ስለሆነ ለመስማት አስቸጋሪ ነበር,culture,abcde12345,12/12/2026,negative,group_a
+syn_007,ምሳሌዎቹ በቀላሉ ለመረዳት የሚረዱ ናቸው,technology,abcde12345,12/12/2026,positive,group_a
+syn_008,በዚህ ርዕስ ላይ ተጨማሪ ማብራሪያ ቢሰጥ ጥሩ ነው,culture,abcde12345,12/12/2026,neutral,group_a
+syn_009,የቀረበው መረጃ የተሟላ አይደለም ብዬ አስባለሁ,podcast,abcde12345,12/12/2026,negative,group_b
+syn_010,እጅግ በጣም ጥሩ ስራ ነው በርቱ,technology,abcde12345,12/12/2026,positive,group_b

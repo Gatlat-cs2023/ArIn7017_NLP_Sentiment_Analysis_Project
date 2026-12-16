@@ -1,0 +1,14 @@
+{
+  "python": "3.13.18",
+  "seed": 42,
+  "model": "Davlan/afro-xlmr-base",
+  "epochs": 6,
+  "lr": 3e-05,
+  "batch": 16,
+  "max_len": 64,
+  "folds": 5,
+  "n_comments": 754,
+  "sklearn": "1.6.1",
+  "transformers": "5.24.1",
+  "torch": "2.14.1+cu130"
+}

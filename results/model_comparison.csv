@@ -1,0 +1,2 @@
+model,accuracy,macro-F1,macro-F1 per fold (mean ± std),weighted-F1,F1 negative,F1 neutral,F1 positive
+TF-IDF + LR,0.659,0.553,0.552 ± 0.043,0.661,0.556,0.318,0.784
