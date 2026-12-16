@@ -26,6 +26,7 @@ The full write-up is in the report (`report/`).
 ## Repository layout
 
 ```
+
 01_collect_data.ipynb              Collect YouTube comments (Colab). Anonymises, tags script, de-duplicates.
 labeling_guide.md                  Rules used for positive / negative / neutral / skip labels.
 scripts/prepare_dataset.py         Cleans the labeled CSV into the final dataset.
@@ -35,8 +36,7 @@ data/
   sample_synthetic.csv             Synthetic rows with the real schema, for testing only (not real comments).
 results/                           Aggregate metrics from notebook 02 (the real-data row-level files are withheld).
 figures/                           Plots written by notebook 02.
-report/                            Report (PDF).
-slides/                            Presentation slides (PDF).
+
 ```
 
 ## How to reproduce
