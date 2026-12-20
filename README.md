@@ -83,7 +83,7 @@ To protect user privacy and comply with YouTube data usage guidelines, the raw c
 
 ## License
 
-The code in this repository is released under the [MIT License](LICENSE). This covers the code, notebooks and aggregate results only. The collected YouTube comments are not part of the repository and are not licensed for redistribution (see "Data availability").
+The code in this repository is released under the [MIT License](https://choosealicense.com/licenses/mit/). This covers the code, notebooks and aggregate results only. The collected YouTube comments are not part of the repository and are not licensed for redistribution (see "Data availability").
 
 ## Credits
 
